@@ -54,7 +54,7 @@
     "@vitejs/plugin-react-swc": "^4.3.3",
     "autoprefixer": "^10.7.1",
     "buffer": "^6.0.3",
-    "elkjs": "^0.12.1",
+    "elkjs": "^0.12.2",
     "events": "^3.3.0",
     "gh-pages": "^6.3.0",
     "process": "^0.11.10",
